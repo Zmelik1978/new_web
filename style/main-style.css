@@ -202,6 +202,12 @@ tr:nth-child(even) {
     object-fit: cover;
     height: auto;
 }
+/* náhledy na výšku (3:4) – sjednotí fotky na šířku s galerií z ostatních let */
+.gallery-portrait img {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    height: auto;
+}
 .gallery-title {
     color: rgb(56, 56, 233);
 }
